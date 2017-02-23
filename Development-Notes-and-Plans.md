@@ -29,3 +29,4 @@ The wiki page is for keeping track of the developing process.
 * Clean-up
     * `radfil_class.__init__` done. (Feb. 23, 2017)
     * `radfil_class.make_fil_spine` done. (Feb. 23, 2017)
+* Synced with upstream. (5:43 pm ET, Feb-23-2017)
