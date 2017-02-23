@@ -16,6 +16,7 @@ The wiki page is for keeping track of the developing process.
 
 ### To be discussed.
 * Do we expect `fil_finder` to find more than one long path (and return more than one length)?
+* Is it clearer changing the `filspine` mask to boolean types.
 
 ### Future
 * Change the calculating of distance to base on the wcs transformation (http://docs.astropy.org/en/stable/coordinates/matchsep.html), instead of simply multiplying the number of pixels by the `image scale`.  This will take care of the projection effect.
