@@ -3,14 +3,27 @@ The wiki page is for keeping track of the developing process.
 ## Recently Changed
 * The code is now capable of partially taking care of non-standard headers.
 * Redundancies in logical conditions are removed.  The code is now capable of dealing with exceptions better.
+* Padding is now fully handled by `numpy.pad` with its `constant` mode.  This allows a more flexible padding scheme.  See the documentation for `numpy.pad` for more information.
+* Add `fil_finder` to the package requirements.
 
 ## To-do
 ### Urgent and Necessary
-* Clean up the distance-related calculations; use `astropy.units` for conversions.
-* Clean up `self.padsize`.
+* Allow scale-free calculation.  This is critical for application on simulations.
+
+### Secondary
+* Clean up the distance-related calculations; use `astropy.units` for conversions.  This is done for `distance` and `imgscale`, other related quantities remain to be cleaned.  (Future modification to make the code scale-free might change some of the cleaning.)
+
+### To be discussed.
+* Do we expect `fil_finder` to find more than one long path (and return more than one length)?
 
 ### Future
 * Change the calculating of distance to base on the wcs transformation (http://docs.astropy.org/en/stable/coordinates/matchsep.html), instead of simply multiplying the number of pixels by the `image scale`.  This will take care of the projection effect.
+* Modify the padding to make it capable of dealing with NaNs at the edge of the image.
 
 ## Possible Modifications
 * Instead of reading in a separate image and header file, is it better to directly take hdu/hdulist/directory pointing to the fits file?
+
+## Progress
+* Clean-up
+    * `radfil_class.__init__` done. (Feb. 23, 2017)
+    * `radfil_class.make_fil_spine` done. (Feb. 23, 2017)
