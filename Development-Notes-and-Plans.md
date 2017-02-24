@@ -8,6 +8,7 @@ The wiki page is for keeping track of the developing process.
 * Remove the order sent to `scipy.interpolate.splprep`, which was not needed if x and y are already ordered (by `curveorder`).
 * Modify all masks to be of the boolean type.
 * Fix the rounding when using float numbers as array indices.
+* All masks are changed to be of the boolean type.
 
 ## To-do
 ### Urgent and Necessary
@@ -18,9 +19,9 @@ The wiki page is for keeping track of the developing process.
 * Clean up the distance-related calculations; use `astropy.units` for conversions.  This is done for `distance` and `imgscale`, other related quantities remain to be cleaned.  (Future modification to make the code scale-free might change some of the cleaning.)
 
 ### To be discussed.
-* Change the order (`k`) sent to `scipy.interpolate.splprep`.  `k` = 3 is recommended, and seems to work better for PerB5.
+* When do we suggest padding?
+* Change the order (`k`) sent to `scipy.interpolate.splprep`.  `k` = 3 is recommended, and seems to work better for PerB5.  >>> Probably it's because that a higher-order spline follows the original points better.
 * Do we expect `fil_finder` to find more than one long path (and return more than one length)?
-* Is it clearer changing the `filspine` mask to boolean types.
 
 ### Future
 * Change the calculating of distance to base on the wcs transformation (http://docs.astropy.org/en/stable/coordinates/matchsep.html), instead of simply multiplying the number of pixels by the `image scale`.  This will take care of the projection effect.
