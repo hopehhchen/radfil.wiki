@@ -24,6 +24,7 @@ The wiki page is for keeping track of the developing process.
 * Do we expect `fil_finder` to find more than one long path (and return more than one length)?
 
 ### Future
+* Allow normalization for each cut.
 * Change the calculating of distance to base on the wcs transformation (http://docs.astropy.org/en/stable/coordinates/matchsep.html), instead of simply multiplying the number of pixels by the `image scale`.  This will take care of the projection effect.
 * Modify the padding to make it capable of dealing with NaNs at the edge of the image.
 
