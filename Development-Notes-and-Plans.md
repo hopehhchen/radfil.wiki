@@ -12,6 +12,7 @@ The wiki page is for keeping track of the developing process.
 
 ## To-do
 ### Urgent and Necessary
+* Clean up `build_profile` further when cleaning `fit_profile`.
 * Allow scale-free calculation.  This is critical for application on simulations.
 
 ### Secondary
@@ -35,4 +36,5 @@ The wiki page is for keeping track of the developing process.
 * Clean-up
     * `radfil_class.__init__` done. (Feb. 23, 2017)
     * `radfil_class.make_fil_spine` done. (Feb. 23, 2017)
+    * `radfil_class.build_profile` done.  (3:52 pm ET, Feb-24-2017)
 * Synced with upstream. (5:43 pm ET, Feb-23-2017)
