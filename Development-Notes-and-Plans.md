@@ -5,6 +5,9 @@ The wiki page is for keeping track of the developing process.
 * Redundancies in logical conditions are removed.  The code is now capable of dealing with exceptions better.
 * Padding is now fully handled by `numpy.pad` with its `constant` mode.  This allows a more flexible padding scheme.  See the documentation for `numpy.pad` for more information.
 * Add `fil_finder` to the package requirements.
+* Remove the order sent to `scipy.interpolate.splprep`, which was not needed if x and y are already ordered (by `curveorder`).
+* Modify all masks to be of the boolean type.
+* Fix the rounding when using float numbers as array indices.
 
 ## To-do
 ### Urgent and Necessary
@@ -15,6 +18,7 @@ The wiki page is for keeping track of the developing process.
 * Clean up the distance-related calculations; use `astropy.units` for conversions.  This is done for `distance` and `imgscale`, other related quantities remain to be cleaned.  (Future modification to make the code scale-free might change some of the cleaning.)
 
 ### To be discussed.
+* Change the order (`k`) sent to `scipy.interpolate.splprep`.  `k` = 3 is recommended, and seems to work better for PerB5.
 * Do we expect `fil_finder` to find more than one long path (and return more than one length)?
 * Is it clearer changing the `filspine` mask to boolean types.
 
