@@ -9,10 +9,12 @@ The wiki page is for keeping track of the developing process.
 * Modify all masks to be of the boolean type.
 * Fix the rounding when using float numbers as array indices.
 * All masks are changed to be of the boolean type.
+* The `build_profile` is rewritten with new profile extracting functions.  The efficiency is increased by an order of 1 to 2.
 
 ## To-do
 ### Urgent and Necessary
 * Clean up `build_profile` further when cleaning `fit_profile`.
+* Move all plotting to a plotter object.
 * Allow scale-free calculation.  This is critical for application on simulations.
 
 ### Secondary
