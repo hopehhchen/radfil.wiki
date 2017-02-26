@@ -17,7 +17,6 @@ The wiki page is for keeping track of the developing process.
 
 ## To-do
 ### Urgent and Necessary
-* Clean up `build_profile` further when cleaning `fit_profile`.
 * Move all plotting to a plotter object.
 * Allow scale-free calculation.  This is critical for application on simulations.
 
