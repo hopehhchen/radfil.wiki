@@ -10,6 +10,10 @@ The wiki page is for keeping track of the developing process.
 * Fix the rounding when using float numbers as array indices.
 * All masks are changed to be of the boolean type.
 * The `build_profile` is rewritten with new profile extracting functions.  The efficiency is increased by an order of 1 to 2.
+* `astropy.modeling` is now used for fitting.  It is more efficient and stable than `lmfit`, with a speed comparable to `scipy.optimize`.
+* Due to the increase in efficiency, both the profile is fitted to both models in `fit_profile`.
+* `cutdist` is removed and partly replaced by `fitdist`.
+* It allows to assign `bgdist` (the range of radial distances used for background removal) from the outside or from the inside.
 
 ## To-do
 ### Urgent and Necessary
