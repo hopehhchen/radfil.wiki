@@ -43,4 +43,6 @@ The wiki page is for keeping track of the developing process.
     * `radfil_class.__init__` done. (Feb. 23, 2017)
     * `radfil_class.make_fil_spine` done. (Feb. 23, 2017)
     * `radfil_class.build_profile` done.  (3:52 pm ET, Feb-24-2017)
+    * `radfil_class.fit_profile` done. (Feb-26-2017)
+    * `radfil_class.plotter` built. (Feb-26-2017)
 * Synced with upstream. (5:43 pm ET, Feb-23-2017)
