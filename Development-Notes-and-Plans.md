@@ -15,6 +15,7 @@ The wiki page is for keeping track of the developing process.
 * `cutdist` is removed and partly replaced by `fitdist`.
 * It allows to assign `bgdist` (the range of radial distances used for background removal) from the outside or from the inside.
 * It is capable of extracting "no-cutting-no-binning" profiles now.
+* The code is mostly scale-free now.  Modifications required to make the codes take `u.Quantity` objects.
 
 ## To-do
 ### Urgent and Necessary
