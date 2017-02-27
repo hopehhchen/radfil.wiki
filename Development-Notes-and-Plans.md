@@ -23,7 +23,7 @@ The wiki page is for keeping track of the developing process.
 
 ### Secondary
 * Change all the physical inputs to allow `astropy.units.Quantity` objects.
-* Clean up the distance-related calculations; use `astropy.units` for conversions.  This is done for `distance` and `imgscale`, other related quantities remain to be cleaned.  (Future modification to make the code scale-free might change some of the cleaning.)
+* Allow users to input `skel_thres` for scale-free cases.
 
 ### To be discussed.
 * When do we suggest padding?
