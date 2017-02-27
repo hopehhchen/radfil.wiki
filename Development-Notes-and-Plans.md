@@ -14,6 +14,7 @@ The wiki page is for keeping track of the developing process.
 * Due to the increase in efficiency, both the profile is fitted to both models in `fit_profile`.
 * `cutdist` is removed and partly replaced by `fitdist`.
 * It allows to assign `bgdist` (the range of radial distances used for background removal) from the outside or from the inside.
+* It is capable of extracting "no-cutting-no-binning" profiles now.
 
 ## To-do
 ### Urgent and Necessary
