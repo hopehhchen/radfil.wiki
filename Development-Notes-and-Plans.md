@@ -16,11 +16,11 @@ The wiki page is for keeping track of the developing process.
 * It allows to assign `bgdist` (the range of radial distances used for background removal) from the outside or from the inside.
 * It is capable of extracting "no-cutting-no-binning" profiles now.
 * The code is mostly scale-free now.  Modifications required to make the codes take `u.Quantity` objects.
+* The code returns dictionaries for the setups and the results.
 
 ## To-do
 ### Urgent and Necessary
 * Move all plotting to a plotter object.
-* Allow scale-free calculation.  This is critical for application on simulations.
 
 ### Secondary
 * Change all the physical inputs to allow `astropy.units.Quantity` objects.
@@ -28,7 +28,6 @@ The wiki page is for keeping track of the developing process.
 
 ### To be discussed.
 * When do we suggest padding?
-* Change the order (`k`) sent to `scipy.interpolate.splprep`.  `k` = 3 is recommended, and seems to work better for PerB5.  >>> Probably it's because that a higher-order spline follows the original points better.
 * Do we expect `fil_finder` to find more than one long path (and return more than one length)?
 
 ### Future
