@@ -35,6 +35,10 @@ The wiki page is for keeping track of the developing process.
 * Change the calculating of distance to base on the wcs transformation (http://docs.astropy.org/en/stable/coordinates/matchsep.html), instead of simply multiplying the number of pixels by the `image scale`.  This will take care of the projection effect.
 * Modify the padding to make it capable of dealing with NaNs at the edge of the image.
 
+### Fancy Features
+* Add finding a value-weighted spine.
+* Add calculating a profile *along* the spine.
+
 ## Possible Modifications
 * Instead of reading in a separate image and header file, is it better to directly take hdu/hdulist/directory pointing to the fits file?
 
